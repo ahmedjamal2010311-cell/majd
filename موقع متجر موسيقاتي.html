@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>موسيقاتي</title>
+
+<style>
+
+body{
+    direction:rtl;
+    font-family:"Tahoma", Arial, sans-serif;
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(135deg,#141e30,#243b55);
+    color:white;
+}
+
+/* الصفحات */
+
+.page{
+    display:none;
+}
+
+#home{
+    display:block;
+}
+
+/* العناوين */
+
+h1{
+    font-size:42px;
+    margin-bottom:10px;
+    color:#00e5ff;
+    text-shadow:0 0 15px rgba(0,229,255,0.5);
+}
+
+h2{
+    color:WHITE;
+}
+
+h3{
+    color:#00e5ff;
+}
+
+/* الأزرار */
+
+button{
+    background:linear-gradient(45deg,#00bcd4,#0097a7);
+    color:white;
+    border:none;
+    padding:14px 30px;
+    margin:8px;
+    border-radius:30px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 4px 15px rgba(0,188,212,0.4);
+}
+
+button:hover{
+    transform:translateY(-4px);
+    box-shadow:0 8px 25px rgba(0,188,212,0.6);
+}
+
+button:active{
+    transform:scale(0.95);
+}
+
+/* المنتجات */
+
+.product{
+    width:40%;
+    display:inline-block;
+    vertical-align:top;
+    margin:12px;
+    padding:18px;
+    border-radius:18px;
+    background:rgba(255,255,255,0.08);
+    box-shadow:0 8px 25px rgba(0,0,0,0.35);
+    transition:0.4s;
+}
+
+.product:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 35px rgba(0,229,255,0.25);
+}
+
+/* الصور */
+
+.img{
+    width:250px;
+    height:145px;
+    border-radius:12px;
+}
+
+/* الأسعار */
+
+.del{
+    color:#ff5a5a;
+    font-weight:bold;
+}
+
+p{
+    line-height:1.8;
+    font-size:15px;
+}
+
+/* حقول الإدخال */
+
+input,
+textarea{
+    height:95px;
+    width: 450px;
+    padding:14px;
+    margin:10px;
+    border:none;
+    border-radius:12px;
+    background:rgba(255, 255, 255, 0.12);
+    color:white;
+    font-size:15px;
+    outline:none;
+}
+
+input::placeholder,
+textarea::placeholder{
+    color:#d0d0d0;
+}
+
+textarea{
+
+}
+
+/* الصفحة الرئيسية */
+
+#home p{
+    font-size:22px;
+    color:#e0e0e0;
+}
+
+</style>
+
+<script>
+
+function openPage(page){
+
+document.getElementById("home").style.display="none";
+document.getElementById("store").style.display="none";
+document.getElementById("gifts").style.display="none";
+document.getElementById("offers").style.display="none";
+document.getElementById("about").style.display="none";
+document.getElementById("contact").style.display="none";
+
+document.getElementById(page).style.display="block";
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<!-- الرئيسية -->
+
+<span id="home" class="page">
+
+<img src="C:\Users\jamal\Desktop\الصور\logo.png">
+
+<h1>
+
+متجر موسيقاتي
+
+</h1>
+
+<p>
+
+أفضل متجر للآلات الموسيقية
+
+</p>
+
+<button onclick="openPage('store')">
+
+المتجر
+
+</button>
+
+<button onclick="openPage('gifts')">
+
+الهدايا
+
+</button>
+
+<button onclick="openPage('offers')">
+
+العروض
+
+</button>
+
+<button onclick="openPage('about')">
+
+من نحن
+
+</button>
+
+<button onclick="openPage('contact')">
+
+تواصل معنا
+
+</button>
+
+</span>
+
+<!-- المتجر -->
+
+<span id="store" class="page">
+
+<h1>
+
+المتجر
+
+</h1>
+
+<button onclick="openPage('home')">
+
+الرئيسية
+
+</button>
+
+<button onclick="openPage('store')">
+
+المتجر
+
+</button>
+
+<button onclick="openPage('gifts')">
+
+الهدايا
+
+</button>
+
+<button onclick="openPage('offers')">
+
+العروض
+
+</button>
+
+<button onclick="openPage('about')">
+
+من نحن
+
+</button>
+
+<button onclick="openPage('contact')">
+
+تواصل معنا
+
+</button>
+
+<br><br>
+
+<span class="product">
+
+<img class="img" src="غيتار الاول.png">
+
+<h3>قيتار</h3>
+<p> <del class="del"> jd 100</del> = 70 jd</p>
+<p>اللون المتوفر : بني</p>
+<p>المتوفر : 310 الة</p>
+<p>الحجم : متوسط</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="غيتار الثاني.png">
+
+<h3>قيتار</h3>
+<p> <del class="del"> jd 120</del> = 84 jd</p>
+<p>اللون المتوفر : احمر</p>
+<p>المتوفر : 84 الة</p>
+<p>الحجم : متوسط</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="غيتار 3.png">
+
+<h3>قيتار</h3>
+<p> <del class="del"> jd 100</del> = 70 jd</p>
+<p>اللون المتوفر : بني داكن</p>
+<p>المتوفر : 89 الة</p>
+<p>الحجم : متوسط</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="غيتار رابع.png">
+
+<h3>قيتار</h3>
+<p> <del class="del"> jd 120</del> = 84 jd</p>
+<p>اللون المتوفر : احمر</p>
+<p>المتوفر : 102 الة</p>
+<p>الحجم : متوسط</p>
+
+
+</span>
+
+<span class="product">
+
+<img class="img" src="كمان الثاني.png">
+
+<h3>كمان</h3>
+<p>65 jd</p>
+<p>اللون المتوفر : بني</p>
+<p>المتوفر : 412 الة</p>
+<p>الحجم : متوسط</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="كمان الاول.png">
+
+<h3>كمان</h3>
+<p>50 jd</p>
+<p>اللون المتوفر : بني</p>
+<p>المتوفر : 220 الة</p>
+<p>الحجم : متوسط</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="كمان احترافي.png">
+
+
+<h3>كمان</h3>
+<p>100 jd</p>
+<p>اللون المتوفر : بني</p>
+<p>المتوفر : 52 الة</p>
+<p>الحجم : متوسط</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="كمان الساق.png">
+
+<h3>كمان</h3>
+<p>60 jd</p>
+<p>اللون المتوفر : بني</p>
+<p>المتوفر : 92 الة</p>
+<p>الحجم : متوسط</p>
+
+</span>
+
+<span  class="product">
+
+<img class="img" src="بيانو الاول.png">
+
+<h3>بيانو</h3>
+<p> <del class="del"> jd 250  </del> = 230 jd</p>
+<p>اللون المتوفر : اسود , اوبيض</p>
+<p>المتوفر : 257 الة</p>
+<p>الحجم : كبير</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="بيانو نقال.png">
+
+<h3>بيانو</h3>
+<p> <del class="del"> jd 75 </del> = 70 jd</p>
+<p>اللون المتوفر : اسود </p>
+<p>المتوفر : 98 الة</p>
+<p>الحجم : متوسط</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="بيانو صغير.png">
+
+<h3>بيانو</h3>
+<p>35 jd</p>
+<p>اللون المتوفر : اسود </p>
+<p>المتوفر : 110 الة</p>
+<p>الحجم : صغير</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="البيانو الرابع.png">
+
+<h3>بيانو</h3>
+<p>10 jd</p>
+<p>اللون المتوفر : رمادي</p>
+<p>المتوفر : 80 الة</p>
+<p>الحجم : صغير</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="بوق الاول.png">
+
+<h3>بوق فرنسي</h3>
+<p>15 jd</p>
+<p>اللون المتوفر : الذهبي</p>
+<p>المتوفر : 400 الة</p>
+<p>الحجم : صغير</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="بوق جاز.png">
+
+<h3>بوق جاز</h3>
+<p>60 jd</p>
+<p>اللون المتوفر : الذهبي </p>
+<p>المتوفر : 100 الة</p>
+<p>الحجم : صغير</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="بوق للصغار.png">
+
+<h3>بوق صغير</h3>
+<p>25 jd</p>
+<p>اللون المتوفر : الذهبي </p>
+<p>المتوفر : 100 الة</p>
+<p>الحجم : صغير</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="ساكسفون.png">
+
+<h3>ساكسفون</h3>
+<p>60 jd</p>
+<p>اللون المتوفر : ذهبي</p>
+<p>المتوفر : 84 الة</p>
+<p>الحجم : متوسط</p>
+
+</span>
+
+<span>
+    <h1>
+فيديو عن متجر موسيقاتي
+    </h1>
+
+<video controls width="600" src="الرسم المتحرك.mp4">
+
+</span>
+
+</span>
+
+<!-- الهدايا -->
+
+<span id="gifts" class="page">
+
+<h1>
+
+الهدايا
+
+</h1>
+
+<button onclick="openPage('home')">
+
+الرئيسية
+
+</button>
+
+<button onclick="openPage('store')">
+
+المتجر
+
+</button>
+
+<button onclick="openPage('gifts')">
+
+الهدايا
+
+</button>
+
+<button onclick="openPage('offers')">
+
+العروض
+
+</button>
+
+<button onclick="openPage('about')">
+
+من نحن
+
+</button>
+
+<button onclick="openPage('contact')">
+
+تواصل معنا
+
+</button>
+
+<h2>سماعات موسيقية</h2>
+
+<h2>كوبونات شراء</h2>
+
+<h2>اكسسوارات موسيقية</h2>
+<br>
+
+<h3>يمكن الحصول على اي نوع من هذه المتاجات عن طريق الفعاليات التي نوفرها في متجر موسيقاتي مثل (عجلة الحض , والخطاف المتحرك) والكثير من الفعاليات الممتعة </h3>
+
+</span>
+
+<!-- العروض -->
+
+<span id="offers" class="page">
+
+<h1>
+
+العروض الخاصة
+
+</h1>
+
+<button onclick="openPage('home')">
+
+الرئيسية
+
+</button>
+
+<button onclick="openPage('store')">
+
+المتجر
+
+</button>
+
+<button onclick="openPage('gifts')">
+
+الهدايا
+
+</button>
+
+<button onclick="openPage('offers')">
+
+العروض
+
+</button>
+
+<button onclick="openPage('about')">
+
+من نحن
+
+</button>
+
+<button onclick="openPage('contact')">
+
+تواصل معنا
+
+</button>
+
+<p>خصم 30% على القيتارات</p>
+
+<p>خصومات على البيانو</p>
+
+<span class="product">
+
+<img class="img" src="C:\Users\jamal\Desktop\الصور\غيتار الاول.png">
+
+<h3>قيتار</h3>
+<p> <del class="del"> jd 100</del> = 70 jd</p>
+<p>اللون المتوفر : بني</p>
+<p>المتوفر : 310 الة</p>
+<p>الحجم : متوسط</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="C:\Users\jamal\Desktop\الصور\غيتار الثاني.png">
+
+<h3>قيتار</h3>
+<p> <del class="del"> jd 120</del> = 84 jd</p>
+<p>اللون المتوفر : احمر</p>
+<p>المتوفر : 84 الة</p>
+<p>الحجم : متوسط</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="C:\Users\jamal\Desktop\الصور\غيتار 3.png">
+
+<h3>قيتار</h3>
+<p> <del class="del"> jd 100</del> = 70 jd</p>
+<p>اللون المتوفر : بني داكن</p>
+<p>المتوفر : 89 الة</p>
+<p>الحجم : متوسط</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="C:\Users\jamal\Desktop\الصور\غيتار رابع.png">
+
+<h3>قيتار</h3>
+<p> <del class="del"> jd 120</del> = 84 jd</p>
+<p>اللون المتوفر : احمر</p>
+<p>المتوفر : 102 الة</p>
+<p>الحجم : متوسط</p>
+
+</span>
+
+<span  class="product">
+
+<img class="img" src="C:\Users\jamal\Desktop\الصور\بيانو الاول.png">
+
+<h3>بيانو</h3>
+<p> <del class="del">jd 250  </del> = 230 jd</p>
+<p>اللون المتوفر : اسود , اوبيض</p>
+<p>المتوفر : 257 الة</p>
+<p>الحجم : كبير</p>
+
+</span>
+
+<span class="product">
+
+<img class="img" src="C:\Users\jamal\Desktop\الصور\بيانو نقال.png">
+
+<h3>بيانو</h3>
+<p> <del class="del">jd 75 </del> = 70 jd</p>
+<p>اللون المتوفر : اسود </p>
+<p>المتوفر : 98 الة</p>
+<p>الحجم : متوسط</p>
+
+</span>
+
+</span>
+
+<!-- من نحن -->
+
+<span id="about" class="page">
+
+<h1>
+
+من نحن
+
+</h1>
+
+<button onclick="openPage('home')">
+
+الرئيسية
+
+</button>
+
+<button onclick="openPage('store')">
+
+المتجر
+
+</button>
+
+<button onclick="openPage('gifts')">
+
+الهدايا
+
+</button>
+
+<button onclick="openPage('offers')">
+
+العروض
+
+</button>
+
+<button onclick="openPage('about')">
+
+من نحن
+
+</button>
+
+<button onclick="openPage('contact')">
+
+تواصل معنا
+
+</button>
+
+<h2>
+
+ نحن متجر مختص في بيع وتصليح الالات الموسيقية المختلفة
+
+</h2>
+
+<h2>
+
+وما نتميز به هو سرعتنا في تصليح الالات الموسيقية وايجاد الأعطال فيها
+
+</h2>
+
+<h2>
+
+وهذا الموقع يوفر الى كل محب للموسيقة ان يأتي الى متجرنا ورؤية ما نوفره من الات موسيقية
+
+</h2>
+
+<br>
+
+<h2>
+
+متجر موسيقاتي يرحب بكم  في اي وقت
+
+</h2>
+
+</span>
+
+<!-- تواصل معنا -->
+
+<span id="contact" class="page">
+
+<h1>
+
+تواصل معنا
+
+</h1>
+
+<button onclick="openPage('home')">
+
+الرئيسية
+
+</button>
+
+<button onclick="openPage('store')">
+
+المتجر
+
+</button>
+
+<button onclick="openPage('gifts')">
+
+الهدايا
+
+</button>
+
+<button onclick="openPage('offers')">
+
+العروض
+
+</button>
+
+<button onclick="openPage('about')">
+
+من نحن
+
+</button>
+
+<button onclick="openPage('contact')">
+
+تواصل معنا
+
+</button>
+
+<br><br>
+
+<input placeholder="الاسم">
+
+<br>
+
+<input placeholder="البريد الإلكتروني">
+
+<br>
+
+<textarea placeholder="اكتب رسالتك"></textarea>
+
+<br>
+
+<button>
+
+إرسال
+
+</button>
+<p style= "font-weight: bold; font-size: 18px;">
+twitter : @musiqati | facebook : musiqati | instagram : @musiqati
+</p>
+</span>
+
+</body>
+
+</html>
